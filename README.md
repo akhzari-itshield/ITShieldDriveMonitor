@@ -2,6 +2,8 @@
 
 برنامه‌ای برای پایش تغییرات فایل‌ها و پوشه‌ها در ویندوز، با رابط گرافیکی فارسی و راست‌چین. این پروژه دو پیاده‌سازی دارد: نسخهٔ Python با PySide6 و نسخهٔ C++ با Qt 6.
 
+![description](https://github.com/akhzari-itshield/ITShieldDriveMonitor/blob/main/DriveMonitor.png)
+
 ## امکانات
 
 - پایش هم‌زمان چند پوشه با فاصلهٔ زمانی قابل تنظیم
